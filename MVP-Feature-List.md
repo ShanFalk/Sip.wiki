@@ -1,4 +1,4 @@
-## 1. User Login/Signup & Demo User
+## 1. User Login, Signup, & Demo
 
 ## 2. Hosting on Heroku
 
