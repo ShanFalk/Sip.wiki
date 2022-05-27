@@ -14,3 +14,15 @@
 
 * index on `email, unique: true`
 
+##  `reviews`
+
+| column name | data type | details |
+| ------- | --- | --- |
+| id | integer | not null, primary key |
+| userId | integer | not null, foreign key|
+| businessId | integer | not null, foreign key |
+| rating | integer | not null, min is 1, max is 5 |
+| answer | text | not null |
+| created_at | date | not null |
+| updated_at | date | not null |
+
