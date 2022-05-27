@@ -26,3 +26,20 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
+##  `businesses`
+
+| column name | data type | details |
+| ------- | --- | --- |
+| id | integer | not null, primary key |
+| ownerId | integer | not null, foreign key |
+| title | string | not null,  max 256 chars |
+| description | text | not null |
+| address | string | not null,  max 256 chars |
+| city | string | not null,  max 256 chars |
+| state | string | not null,  max 256 chars |
+| zipCode | string | not null,  max 50 chars |
+| lat | decimal | not null |
+| lng | decimal | not null |
+| created_at | date | not null |
+| updated_at | date | not null |
+
