@@ -6,9 +6,9 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
-| userName | string | not null, 50 char limit |
-| email | string | not null, unique |
-| hashedPassword | string | not null, BINARY |
+| userName | string | not null, min 4 chars|
+| email | string | not null, unique, is an email |
+| hashedPassword | string | not null, BINARY, min 6 chars |
 | created_at | date | not null |
 | updated_at | date | not null |
 
