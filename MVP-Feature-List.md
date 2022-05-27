@@ -4,6 +4,6 @@
 
 ## 3. Businesses
 
-## 4. Reviews / ratings
+## 4. Reviews & Ratings
 
 ## 5. \*\*Bonus\*\* Google Maps
