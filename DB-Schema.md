@@ -6,13 +6,13 @@
 | column name | data type | details |
 | ------- | --- | --- |
 | id | integer | not null, primary key |
-| userName | string | not null, min 4 chars|
+| userName | string | not null, max 30 chars, unique, is not an email |
 | email | string | not null, unique, is an email |
-| hashedPassword | string | not null, BINARY, min 6 chars |
+| hashedPassword | string | not null, BINARY |
 | created_at | date | not null |
 | updated_at | date | not null |
 
-* index on `email, unique: true`
+* index on `email`
 
 ##  `reviews`
 
