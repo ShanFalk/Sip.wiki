@@ -12,8 +12,6 @@
 | created_at | date | not null |
 | updated_at | date | not null |
 
-* index on `email`
-
 ##  `reviews`
 
 | column name | data type | details |
