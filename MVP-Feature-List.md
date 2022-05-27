@@ -6,4 +6,4 @@
 
 ## 4. Reviews / ratings
 
-## 5. **Bonus** Google Maps
+## 5. Bonus Google Maps
