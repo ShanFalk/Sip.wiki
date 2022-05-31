@@ -36,6 +36,7 @@
 | city | string | not null,  max 256 chars |
 | state | string | not null,  max 256 chars |
 | zipCode | string | not null,  max 50 chars |
+| imageUrl | string | not null, max 256 chars |
 | lat | decimal | not null |
 | lng | decimal | not null |
 | created_at | date | not null |
