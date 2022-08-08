@@ -21,5 +21,5 @@
 * A logged in User can edit the review they created
 * A logged in User can delete the review they created
 
-## 5. \*\*Bonus\*\* Google Maps
+## 5. \*\*Bonus\*\* Maps
 * A map with the location of the business renders in the business details page
